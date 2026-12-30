@@ -1,3 +1,12 @@
+# MeowProto 🐱
+
+**MeowProto** is a Telegram MTProto API framework for Python, maintained by [meowhubdbg](https://github.com/meowhubdbg).
+It is a fork of [Kurigram](https://github.com/kurigram-org/kurigram), itself a fork of [Pyrogram](https://github.com/pyrogram/pyrogram) — full credit to their authors and maintainers. Licensed under LGPL-3.0, same as upstream.
+
+Drop-in replacement: install `meowtproto`, keep importing `pyrogram`.
+
+---
+
 <p align="center">
     <a href="https://github.com/kurigram-org/kurigram">
         <img
