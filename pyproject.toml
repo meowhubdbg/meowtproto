@@ -66,8 +66,8 @@ keywords = [
 [project.urls]
 Homepage = "https://kurigram.dev"
 Documentation = "https://docs.kurigram.dev"
-Source = "https://github.com/kurigram-org/kurigram"
-Issues = "https://github.com/kurigram-org/kurigram/issues"
+Source = "https://github.com/meowhubdbg/meowtproto"
+Issues = "https://github.com/meowhubdbg/meowtproto/issues"
 Community = "https://t.me/kurigram_chat"
 
 [project.optional-dependencies]
